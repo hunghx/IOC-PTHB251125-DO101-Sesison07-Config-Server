@@ -1,0 +1,16 @@
+spring:
+    application:
+        name: service-b
+    config:
+      import: optional:configserver:http://localhost:8888/
+server:
+  port: 8082
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh
+app:
+  title: service-b
+  username: root
+  pass: 12345678
